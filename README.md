@@ -7,7 +7,7 @@ I'm an ops person turned builder, based in NYC. I spent 10+ years running multi-
 | Project | What it does | How it's built |
 |---|---|---|
 | 🏈 **[Iowa Game Today](https://iowagametoday.com)** · [repo](https://github.com/bunkrich/iowa-game-today) | Where to watch every Iowa Hawkeyes game: channel, stream and start time, each one sourced and status-checked | Python static-site generator; a sourced data file with Confirmed / Listed / TBA rules; Netlify edge function for local TV |
-| 🎄 **[North Pole Picks](https://northpolepicks.com)** | Every Christmas movie, one Picks Score, and where to watch it in the US | Python pipeline and GitHub Actions data refresh (TMDB + Wikidata); a daily AI tag review that opens and ships its own pull requests |
+| 🎄 **[North Pole Picks](https://northpolepicks.com)** · [repo](https://github.com/bunkrich/north-pole-picks) | Every Christmas movie, one Picks Score, and where to watch it in the US | Python pipeline and GitHub Actions data refresh (TMDB + Wikidata); a daily AI tag review that opens and ships its own pull requests |
 | 📺 **[Clubhouse Tonight](https://clubhousetonight.com)** · [repo](https://github.com/bunkrich/clubhouse-tonight) | A live Bravo schedule: premieres, Watch What Happens Live guests, Peacock drops | Scheduled AI run every morning that refreshes the data, with an honest run log and a measured cost log |
 
 ### 🧰 How I work
